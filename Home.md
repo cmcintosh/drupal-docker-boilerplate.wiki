@@ -7,7 +7,9 @@ Step by Step procedure on Setting up Drupal on Docker.
 5. Go to the cloned project, then open the **docker-compose.yml** file, (Automatically creates database)
 
 `environment:`
+
    `- MYSQL_ROOT_PASSWORD=root`
+
    `- MYSQL_DATABASE=drupal`
 
   - Insert the code above under **mysql:**
